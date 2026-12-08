@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aayushi Agarwal</title>
-<meta name="description" content="Aayushi Agarwal is a Principal Product Manager working on AI-powered subscriptions, pricing, packaging and payments.">
+<meta name="description" content="Aayushi Agarwal is a Product Growth Lead at Adobe working on AI monetization, retention and pricing.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
@@ -75,7 +75,8 @@ section.block{padding:8px 0 64px}
 .chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;text-align:left;padding:0;display:flex;flex-direction:column}
-.card:hover{border-color:var(--accent)}
+.card{transition:transform .18s ease,box-shadow .18s ease}.card:hover{border-color:var(--accent);transform:translateY(-3px);box-shadow:0 10px 22px rgba(30,40,70,.12)}
+@media (prefers-reduced-motion:reduce){.card,.card:hover{transition:none;transform:none}}
 .shot{position:relative;aspect-ratio:16/10;background:var(--block);display:grid;place-items:center;overflow:hidden}
 .shot .ph{font-family:var(--sans);font-size:.85rem;color:var(--muted)}
 .shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -138,12 +139,12 @@ footer{font-family:var(--sans);font-size:.85rem;color:var(--muted);border-top:1p
   <div class="hero">
     <div>
       <h1>I turn products into things people happily pay for.</h1>
-      <p class="lead">Principal Product Manager, Growth &amp; Monetization at Adobe. AI-powered subscriptions, pricing, packaging and payments.</p>
+      <p class="lead">Product Growth Lead, AI Monetization at Adobe. 14+ years across product, growth and strategy.</p>
       <div class="btns">
         <button class="btn primary" data-go="projects">See my launches</button>
-        <a class="btn" href="https://www.linkedin.com/in/aayushi-agarwal/">LinkedIn</a>
-        <a class="btn" href="mailto:YOUR_EMAIL@example.com">Email</a>
-        <a class="btn" href="resume.pdf">Resume</a>
+        <a class="btn" href="https://www.linkedin.com/in/aayushiagarwal">LinkedIn</a>
+        <button class="btn" data-go="experience">Resume &amp; experiences</button>
+        <a class="btn" href="mailto:aayushiagarwal07@gmail.com">Reach out</a>
       </div>
     </div>
     <!-- Put a portrait photo (4:5 works best) at images/profile.jpg -->
@@ -151,16 +152,17 @@ footer{font-family:var(--sans);font-size:.85rem;color:var(--muted);border-top:1p
   </div>
 
   <div class="focus">
-    <div class="tile"><h3>Subscriptions &amp; pricing</h3><p>Plans, packaging and pricing for AI-powered consumer products.</p></div>
-    <div class="tile"><h3>Payments &amp; checkout</h3><p>Making it simple for customers and sellers to pay and get paid.</p></div>
-    <div class="tile"><h3>Data-led growth</h3><p>Experimentation and analytics to find what actually moves the numbers.</p></div>
+    <div class="tile"><h3>AI monetization</h3><p>Usage metering, tokenomics and AI-entitlement SKUs for consumer and business subscribers.</p></div>
+    <div class="tile"><h3>Retention &amp; growth</h3><p>Product-led growth, pricing and experiments that drove $100M+ in recurring revenue.</p></div>
+    <div class="tile"><h3>Payments &amp; commerce</h3><p>Seller payouts, lending and marketplace experiences at eBay and American Express.</p></div>
   </div>
 
   <section class="block">
     <h2>About</h2>
-    <p>I build consumer-facing products where the customer experience and the business model have to work together. At Adobe, I work on AI-powered subscriptions, pricing and packaging, and payments-led growth.</p>
-    <p>Before Adobe, I built payments and seller experiences at eBay and data and analytics products at American Express. My earlier years in consulting and analytics taught me to start from the data and the business problem.</p>
-    <p>Add one or two sentences here about what you care about outside your job title.</p>
+    <p>I lead product growth at Adobe, focused on AI monetization. My work sits where the customer experience and the business model meet: usage metering, pricing, packaging and retention for the Creativity and Productivity business, which serves 200M+ creators.</p>
+    <p>Over 14+ years in product management and strategy consulting, I built commerce and payments products at eBay, a data platform at American Express, and led strategy projects at PwC.</p>
+    <p>What energizes me most is understanding the customer, bringing clarity to ambiguity, using data to guide decisions and driving ideas through to execution. Lately I&rsquo;m building small AI-first products and agents.</p>
+    <p>Outside work I bike, play basketball and pickleball, and read about behavioral science. I also write on <a href="https://aayushiagarwal.substack.com/">Substack</a> and <a href="https://medium.com/@aayushi726">Medium</a>.</p>
   </section>
 </div>
 
@@ -168,7 +170,7 @@ footer{font-family:var(--sans);font-size:.85rem;color:var(--muted);border-top:1p
 <div role="tabpanel" id="p-projects" aria-labelledby="t-projects" hidden>
   <section class="block" style="padding-top:48px">
     <h2>Projects I launched</h2>
-    <p>Select a project to see screenshots, the problem and the outcome.</p>
+    <p>Select a project to see visuals, the problem and the outcome.</p>
     <div class="chips" id="chips"></div>
     <div class="grid" id="grid"></div>
   </section>
@@ -179,27 +181,44 @@ footer{font-family:var(--sans);font-size:.85rem;color:var(--muted);border-top:1p
   <section class="block" style="padding-top:48px">
     <h2>Experience</h2>
     <div class="job">
-      <h3>Principal Product Manager, Growth &amp; Monetization</h3>
-      <div class="meta">Adobe &middot; Jun 2023 to present</div>
-      <ul>
-        <li>Lead AI-powered subscription, pricing and packaging strategy.</li>
-        <li>Own payments and monetization growth.</li>
-        <li>Add your top result here, such as a metric you moved.</li>
-      </ul>
+      <h3>Product Growth Lead, AI Monetization</h3>
+      <div class="meta">Adobe &middot; Jun 2025 to present &middot; San Francisco Bay Area</div>
+      <ul><li>Lead AI adoption, growth and monetization for Creative Professionals and Creators, including Firefly, Adobe’s AI-native venture for image, vector, audio and video generation.</li><li>Build AI monetization with usage metering, tokenomics and SKUs with AI entitlements.</li><li>Products: Creative Cloud bundle, Photoshop, Illustrator, Premiere Pro, Acrobat and 50+ single apps and bundled SKUs for B2C and B2B subscribers.</li></ul>
     </div>
     <div class="job">
-      <h3>Senior Product Manager, Payments &amp; Seller Experiences</h3>
-      <div class="meta">eBay &middot; add dates</div>
-      <ul><li>Add what you owned and the outcome.</li></ul>
+      <h3>Product Growth Lead, Subscriber Retention</h3>
+      <div class="meta">Adobe &middot; Jun 2023 to Jun 2025</div>
+      <ul><li>Led monetization and retention for the Creativity and Productivity business, 80% of Adobe’s total ARR.</li><li>Drove $100M+ in incremental recurring revenue through PLG motions, company-wide pricing and portfolio transformation toward AI entitlements, and high-velocity growth experiments.</li><li>Led a cross-functional team of 50+ across GTM, Marketing, Design, Data Science, Platform and Engineering.</li></ul>
     </div>
     <div class="job">
-      <h3>Product Manager, Data and Analytics</h3>
-      <div class="meta">American Express &middot; add dates</div>
-      <ul><li>Add what you owned and the outcome.</li></ul>
+      <h3>Speaker and Advisor, Product Growth</h3>
+      <div class="meta">Product School &middot; Jun 2021 to present</div>
+      <ul><li>Speak and advise at apps growth and monetization conferences.</li></ul>
     </div>
     <div class="job">
-      <h3>Earlier roles</h3>
-      <div class="meta">Management Consultant, PwC &middot; Founding PM intern, Cahoot.ai &middot; Senior Business Analyst, TCS</div>
+      <h3>Principal Product Manager, Marketplace and Seller Earnings</h3>
+      <div class="meta">eBay &middot; Jan 2021 to May 2023 &middot; San Francisco Bay Area</div>
+      <ul><li>Built an internal fintech start-up (think PayPal within eBay) and launched products 0 to 1, scaling to global markets for 18M sellers.</li><li>Led growth and retention for 2B+ listings and 18M+ sellers across 190+ markets, with a cross-functional team of 12.</li><li>Launched Seller Working Capital, eBay Wallet and Sell to Buy.</li><li>Shipped AI-assisted listing creation and the Nurture and Celebrate seller milestone experience.</li></ul>
+    </div>
+    <div class="job">
+      <h3>Senior Product and Strategy Consultant, Tech and Media</h3>
+      <div class="meta">PwC &middot; Jun 2018 to Aug 2019</div>
+      <ul><li>Advised technology and media clients on product strategy, market entry and growth across North America, Europe and Asia.</li><li>Built the market opportunity and commercial case for an AR/VR entry in Japan ahead of the 2020 Olympics, and a go-to-market and pricing strategy for Google Home Assistant across Asian markets.</li><li>Led business development: marketing playbooks for PwC’s analytics and AI/ML products, and competitor analysis reports for leadership.</li></ul>
+    </div>
+    <div class="job">
+      <h3>Vice President, Careers</h3>
+      <div class="meta">IIM Kozhikode &middot; Jun 2016 to May 2018</div>
+      <ul><li>Led the two-sided jobs marketplace at business school, partnering with 20+ companies and converting 5 new recruiters.</li><li>The batch recorded 100% student placement.</li></ul>
+    </div>
+    <div class="job">
+      <h3>Product Manager, Data Platform</h3>
+      <div class="meta">American Express &middot; Feb 2015 to Jun 2016</div>
+      <ul><li>Built the roadmap to consolidate six legacy data systems into a Centralized Data Platform, improving operating velocity by 30% and saving $2M a year.</li><li>Prioritized the migration of 1,200+ variables and led a team of 6 from ideation to launch.</li></ul>
+    </div>
+    <div class="job">
+      <h3>Product Manager, Digital Experiences</h3>
+      <div class="meta">Tata Group &middot; Jul 2013 to Jan 2015</div>
+      <ul><li>Recruited into Tata’s Digital Product and Strategy organization through the TAS Strategy Practice, in a cohort of 30 graduates.</li></ul>
     </div>
   </section>
 </div>
@@ -212,6 +231,13 @@ footer{font-family:var(--sans);font-size:.85rem;color:var(--muted);border-top:1p
       <tr><td>MS, Business Analytics</td><td>UCLA Anderson</td></tr>
       <tr><td>MBA</td><td>IIM Kozhikode</td></tr>
       <tr><td>BE</td><td>BITS Pilani</td></tr>
+    </table>
+    <h2 style="margin-top:40px">Also</h2>
+    <table>
+      <tr><td>Dean&rsquo;s Merit Fellowship</td><td>UCLA Anderson</td></tr>
+      <tr><td>Gold Medal, Basketball</td><td>Inter IIM sports tournament</td></tr>
+      <tr><td>Certification</td><td>CFA Level 1</td></tr>
+      <tr><td>Languages</td><td>English, Hindi, German</td></tr>
     </table>
   </section>
 </div>
@@ -239,31 +265,81 @@ footer{font-family:var(--sans);font-size:.85rem;color:var(--muted);border-top:1p
    ============================================================ */
 const projects = [
   {
-    title: "Project name 1",
-    company: "Adobe",
-    summary: "One line on what you launched and who it was for.",
-    problem: "What problem customers or the business had.",
-    role: "Your role and who you worked with.",
-    impact: "Measurable result you can share publicly.",
-    images: ["images/projects/adobe-1-a.png", "images/projects/adobe-1-b.png", "images/projects/adobe-1-c.png"]
+    "title": "Monetizing AI in Creative Cloud and Firefly",
+    "company": "Adobe",
+    "summary": "Usage metering, tokenomics and AI-entitlement SKUs that make AI easy to adopt and clear to pay for across Creative Cloud and Firefly.",
+    "problem": "Generative AI has real costs and new usage patterns. Creative Professionals and Creators needed clear ways to adopt AI and pay for it.",
+    "role": "Product Growth Lead, AI Monetization. I lead AI adoption, growth and monetization for Creative Professionals and Creators using Firefly.",
+    "impact": "New AI monetization initiatives across the Creative Cloud bundle, Photoshop, Illustrator, Premiere Pro, Acrobat and 50+ single apps and bundled SKUs, for B2C and B2B subscribers.",
+    "images": [
+      "images/projects/adobe-ai-monetization.svg"
+    ]
   },
   {
-    title: "Project name 2",
-    company: "eBay",
-    summary: "One line on what you launched and who it was for.",
-    problem: "What problem customers or sellers had.",
-    role: "Your role and who you worked with.",
-    impact: "Measurable result you can share publicly.",
-    images: ["images/projects/ebay-1-a.png", "images/projects/ebay-1-b.png"]
+    "title": "Retention - Subscription Monetization and Growth",
+    "company": "Adobe",
+    "summary": "Product-led growth, pricing and portfolio changes, and high-velocity experiments to retain and grow subscribers.",
+    "problem": "Retention and monetization for the Creativity and Productivity business, which accounts for 80% of Adobe’s total ARR.",
+    "role": "Product Growth Lead, Subscriber Retention. I led a cross-functional team of 50+ across GTM, Marketing, Design, Data Science, Platform and Engineering.",
+    "impact": "$100M+ in incremental recurring revenue.",
+    "images": [
+      "images/projects/adobe-retention.svg"
+    ]
   },
   {
-    title: "Project name 3",
-    company: "American Express",
-    summary: "One line on what you launched and who it was for.",
-    problem: "What problem the business or customers had.",
-    role: "Your role and who you worked with.",
-    impact: "Measurable result you can share publicly.",
-    images: ["images/projects/amex-1-a.png"]
+    "title": "Seller Working Capital",
+    "company": "eBay",
+    "summary": "eBay’s lending program for sellers, launched 0 to 1 inside an internal fintech start-up.",
+    "problem": "Sellers needed a way to access capital tied to their selling on eBay.",
+    "role": "Principal PM, Marketplace and Seller Earnings. I led a team of 12 engineers, analysts, designers and researchers from concept to launch.",
+    "impact": "Part of a payments product suite launched 0 to 1 and scaled to global markets, used by 18M sellers.",
+    "images": [
+      "images/projects/ebay-working-capital.svg"
+    ]
+  },
+  {
+    "title": "eBay Wallet and Sell to Buy",
+    "company": "eBay",
+    "summary": "Faster, more flexible payouts for sellers, plus a way to spend earnings on eBay purchases.",
+    "problem": "Sellers wanted faster, more flexible control over their earnings.",
+    "role": "Principal PM, Marketplace and Seller Earnings. I launched both products 0 to 1.",
+    "impact": "Express payouts through eBay Wallet, and Sell to Buy launched globally.",
+    "images": [
+      "images/projects/ebay-wallet.svg"
+    ]
+  },
+  {
+    "title": "AI-assisted listing creation",
+    "company": "eBay",
+    "summary": "Generative AI listing creation that helps sellers produce high-quality listings faster.",
+    "problem": "Creating good listings is slow, and listing quality affects whether items sell.",
+    "role": "Principal PM, Marketplace and Seller Earnings, working with engineering, design and research.",
+    "impact": "Improved sell-through rate across a marketplace of about 2B listings.",
+    "images": [
+      "images/projects/ebay-ai-listing.svg"
+    ]
+  },
+  {
+    "title": "Nurture and Celebrate",
+    "company": "eBay",
+    "summary": "A seller milestone experience that motivates progression, built on infrastructure designed to scale.",
+    "problem": "Sellers needed encouragement and recognition as they grew on the platform.",
+    "role": "Principal PM. I conceived and shipped the experience and built the platform infrastructure to scale it.",
+    "impact": "A milestone experience that motivates seller progression, on infrastructure built to scale.",
+    "images": [
+      "images/projects/ebay-nurture-celebrate.svg"
+    ]
+  },
+  {
+    "title": "Centralized Data Platform",
+    "company": "American Express",
+    "summary": "A roadmap to consolidate six legacy data systems into one centralized platform.",
+    "problem": "Redundant legacy data systems slowed teams down and limited access to data.",
+    "role": "Product Manager, Data Platform. I led a team of 6 cross-functional partners from ideation to launch and ran trainings for adoption.",
+    "impact": "30% improvement in operating velocity and $2M in annual cost savings, with 1,200+ variables prioritized for migration.",
+    "images": [
+      "images/projects/amex-data-platform.svg"
+    ]
   }
 ];
 
