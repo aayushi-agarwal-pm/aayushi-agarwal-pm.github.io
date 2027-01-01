@@ -42,7 +42,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;gap:2
 .hero h1{font-family:var(--sans);font-size:clamp(2rem,4.2vw,3.1rem);line-height:1.05;letter-spacing:-.02em;margin:0 0 20px;font-weight:700}
 .hero .lead{font-size:1.25rem;color:var(--muted);max-width:34ch;margin:0 0 28px}
 .btns{display:flex;flex-wrap:wrap;gap:12px;font-family:var(--sans)}
-.btn{display:inline-block;padding:11px 20px;border-radius:999px;border:1.5px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:500;font-size:.95rem}
+.btn{display:inline-block;background:transparent;font-family:var(--sans);cursor:pointer;padding:11px 20px;border-radius:999px;border:1.5px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:500;font-size:.95rem}
 .btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
 .btn:hover{transform:translateY(-1px)}
 .portrait{position:relative;justify-self:center;width:min(100%,340px)}
@@ -161,6 +161,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
       <h1>I build and grow consumer products that delight users and create business impact.</h1>
       <p class="lead">Product Growth Lead, AI Monetization at Adobe. 14+ years across product, growth and strategy.</p>
       <div class="btns">
+        <button class="btn primary" data-go="buildlab">My Build Lab</button>
         <a class="btn" href="https://www.linkedin.com/in/aayushi-agarwal/" target="_blank" rel="noopener">LinkedIn</a>
       </div>
     </div>
